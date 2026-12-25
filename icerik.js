@@ -8,6 +8,8 @@
 //
 // ad ve adres zorunlu. aciklama, konu ve tarih ('2027-01-15') isteğe bağlı.
 // Konu yazarsan listenin üstünde filtre düğmeleri çıkar. Tarih yazarsan en yeni kayıt başa gelir.
+//
+// Kartta resim çıksın istersen klasörüne kapak.jpg koy (1280x800) ve satıra ekle: resim: 'ornek-klasor/kapak.jpg'
 
 window.ICERIK = [
 
