@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yapayzeka.btrehberilab.com.tr/sitemap.xml

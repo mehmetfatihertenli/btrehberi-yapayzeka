@@ -1,0 +1,15 @@
+// Cloudflare yayın ayarı. Silme.
+{
+  "name": "btrehberi-yapayzeka",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    {
+      "pattern": "yapayzeka.btrehberilab.com.tr",
+      "custom_domain": true
+    }
+  ]
+}
