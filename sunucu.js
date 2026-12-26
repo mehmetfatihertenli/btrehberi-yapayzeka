@@ -1,5 +1,5 @@
 // Videoyu parça parça verir. Telefonlar (özellikle iPhone) ve ileri sarma bunu ister; düz dosya sunumu aralık isteğini karşılamıyor.
-const BOY = {"/makine-nasil-gorur/video.mp4":17254156,"/makine-nasil-ogrenir/video.mp4":17269408,"/sohbet-botu-nasil-konusur/video.mp4":17356895,"/yapay-zeka-neden-uydurur/video.mp4":16123473,"/siradaki-videoyu-kim-secti/video.mp4":15980015}; // derle.mjs doldurur: yol → bayt
+const BOY = {"/makine-nasil-gorur/video.mp4":17254156,"/makine-nasil-ogrenir/video.mp4":17269408,"/sohbet-botu-nasil-konusur/video.mp4":17355348,"/yapay-zeka-neden-uydurur/video.mp4":16121403,"/siradaki-videoyu-kim-secti/video.mp4":15976129}; // derle.mjs doldurur: yol → bayt
 const parca = async (govde, bas, uzunluk) => {
   const { readable, writable } = new FixedLengthStream(uzunluk), okur = govde.getReader({ mode: 'byob' }), yazar = writable.getWriter();
   const is = (async () => {
