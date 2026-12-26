@@ -9,3 +9,10 @@
 .yz summary{min-height:46px;display:flex;align-items:center;font-weight:700;cursor:pointer}
 .yz summary::before{content:'+';width:1.4em;font-size:1.3em}
 .yz [open]>summary::before{content:'−'}
+.yz .film{aspect-ratio:16/9;background:#1d3630;border-radius:14px;overflow:hidden}
+.yz .film button{display:block;position:relative;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer}
+.yz .film img,.yz .film iframe{display:block;width:100%;height:100%;border:0;object-fit:cover}
+.yz .film i{position:absolute;inset:0;margin:auto;width:76px;height:76px;display:grid;place-items:center;border-radius:50%;background:#ef7d57}
+.yz .film svg{width:38px;fill:#fff}
+.yz .film button:hover i{background:#d9653f}
+.yz .film button:focus-visible{outline:4px solid #ef7d57;outline-offset:-4px}
