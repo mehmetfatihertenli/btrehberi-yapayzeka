@@ -1,0 +1,11 @@
+.yz video{display:block;width:100%;aspect-ratio:16/9;background:#1d3630;border-radius:14px}
+.yz .konular{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:4px 20px}
+.yz .konular li{margin:0}
+.yz .konular button{display:flex;gap:14px;width:100%;min-height:46px;align-items:center;padding:8px 10px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.yz .konular button:hover{background:rgb(36 71 62/.09)}
+.yz .konular button:focus-visible,.yz summary:focus-visible{outline:3px solid #ef7d57;outline-offset:2px}
+.yz .konular b{min-width:3.2ch;font-variant-numeric:tabular-nums}
+.yz .metin{margin-top:28px}
+.yz summary{min-height:46px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+.yz summary::before{content:'+';width:1.4em;font-size:1.3em}
+.yz [open]>summary::before{content:'−'}
