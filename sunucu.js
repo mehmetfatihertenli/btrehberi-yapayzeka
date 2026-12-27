@@ -1,5 +1,5 @@
 // Videoyu parça parça verir. Telefonlar (özellikle iPhone) ve ileri sarma bunu ister; düz dosya sunumu aralık isteğini karşılamıyor.
-const BOY = {"/makine-nasil-ogrenir/video.mp4":17269408}; // derle.mjs doldurur: yol → bayt
+const BOY = {}; // derle.mjs doldurur: yol → bayt
 const parca = async (govde, bas, uzunluk) => {
   const { readable, writable } = new FixedLengthStream(uzunluk), okur = govde.getReader({ mode: 'byob' }), yazar = writable.getWriter();
   const is = (async () => {
